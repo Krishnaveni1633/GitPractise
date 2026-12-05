@@ -1,4 +1,4 @@
-print("My first Git project")
+print("Hello from Master Branch")
 print("Learning Git and GitHub")
 print("Now learning how Git tracks changes")
 print("This is my first feature branch")
